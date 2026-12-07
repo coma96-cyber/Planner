@@ -12,6 +12,6 @@ export const APPROVAL_CAL_ID = "";
 
 // 비워 두면 현재 주소를 사용합니다. 구글 클라우드의 "승인된 리디렉션 URI"와 글자 하나까지 같아야 합니다.
 // (예: "https://아이디.github.io/diary/")
-export const REDIRECT_URI = "";
+export const REDIRECT_URI = "https://coma96.github.io/planner/";
 
 export const APP_NAME = "업무일정";
